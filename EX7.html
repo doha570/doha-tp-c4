@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 7 - Animations CSS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: #f4f7f6;
+            gap: 50px;
+        }
+
+        .section {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            width: 300px;
+        }
+
+        
+        .btn-animated {
+            background-color: #3498db;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            outline: none;
+            /* Transition fluide */
+            transition: all 0.3s ease;
+        }
+
+        .btn-animated:hover {
+            background-color: #2980b9;
+            transform: scale(1.1); /* Grossissement */
+            box-shadow: 0 8px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        .btn-animated:active {
+            transform: scale(0.95);
+        }
+
+        /* 7.2 Animation de chargement (Spinner) */
+        .spinner {
+            width: 60px;
+            height: 60px;
+            border: 6px solid #e0e0e0;
+            border-top: 6px solid #3498db;
+            border-radius: 50%;
+            margin: 20px auto;
+            /* Animation de rotation */
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        h2 { color: #2c3e50; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+    <div class="section">
+        <h2>7.1 Bouton</h2>
+        <button class="btn-animated">Survole-moi !</button>
+    </div>
+
+    <div class="section">
+        <h2>7.2 Chargement</h2>
+        <div class="spinner"></div>
+        <p>Chargement en cours...</p>
+    </div>
+
+</body>
+</html>

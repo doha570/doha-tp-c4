@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        </head>
+        <style>
+        
+  /* 1. Tous les liens dans la navigation */
+.main-nav a {
+  color: rgb(106, 78, 35);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* 2. Le lien actif */
+.main-nav a.active {
+  color: rgb(0, 102, 255);
+  
+}
+
+/* 3. L'article avec la classe featured */
+.post.featured {
+  background-color: #f0f8ff;
+  
+  
+}
+
+/* 4. Premier paragraphe de chaque article */
+.post.featured p:first-of-type {
+  font-weight: bold;
+  color: green;
+}
+
+/* 5. Les <li> pairs */
+li:nth-child(even) {
+  background-color: #aaa3ec;
+  
+}
+
+
+            </style>
+        <body>
+<nav class="main-nav">
+  <ul>
+    <li><a href="/" class="active">Accueil</a></li>
+    <li><a href="/about">À propos</a></li>
+    <li><a href="/contact">Contact</a></li>
+  </ul>
+</nav>
+<main>
+  <article class="post featured">
+    <h2>Premier article</h2>
+    <p>Ce paragraphe est le premier de l'article.</p>
+  <p>Ce deuxième paragraphe sert à vérifier que seul le premier est sélectionné avec :first-of-type.</p>
+  <p>Encore un autre paragraphe pour voir le comportement global.</p>
+
+  </article>
+  <article class="post">
+    <h2>Deuxième article</h2>
+      <p>Voici le premier paragraphe du deuxième article. Il doit aussi être stylé différemment.</p>
+  <p>Ce contenu est là pour tester les sélecteurs CSS.</p>
+
+  </article>
+
+  <p>Question 1 :Order d'importance: p , .text , p.text , #main , #main .text p</p>
+  <p>Question 2 : Même spécificité donc la dernière règle dans le CSS gagne</p>
+  <p> Question 3 :Il faut éviter !important car il casse la logique normale de la spécificité, rend le code difficile à maintenir et oblige souvent à utiliser encore plus de !important par la suite (effet boule de neige).
+</p>
+
+</main> 

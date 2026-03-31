@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 6 - Système de Couleurs (Sans JS)</title>
+    <style>
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #212529;
+            --primary-color: #4a90d9;
+            --card-bg: #f8f9fa;
+            --border-color: #dee2e6;
+            --accent-color: #e83e8c;
+        }
+
+        #theme-checkbox:checked~.page-wrapper {
+            --bg-color: #121212;
+            --text-color: #e0e0e0;
+            --primary-color: #6fb1fc;
+            --card-bg: #1e1e1e;
+            --border-color: #333333;
+            --accent-color: #f06292;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .page-wrapper {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            transition: inherit;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 400px;
+            width: 100%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--primary-color);
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .theme-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 20px;
+            -webkit-user-select: none;
+
+            user-select: none;
+        }
+
+        .theme-button:hover {
+            opacity: 0.9;
+        }
+
+
+        #theme-checkbox {
+            display: none;
+        }
+
+        .accent {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <input type="checkbox" id="theme-checkbox">
+
+
+    <div class="page-wrapper">
+        <div class="card">
+            <h1>Thème Dynamique</h1>
+
+            <p class="accent">Magie du CSS pur !</p>
+
+
+            <label for="theme-checkbox" class="theme-button">Changer de thème</label>
+        </div>
+    </div>
+
+</body>
+
+</html>

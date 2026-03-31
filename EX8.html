@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercice 8 - Quiz de Révision</title>
+    <style>
+        .quiz-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+        }
+
+
+
+        .question {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 10px;
+
+        }
+
+        .question-text {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .options {
+            list-style: none;
+            padding: 0;
+        }
+
+        .options li {
+            padding: 10px 15px;
+            margin-bottom: 5px;
+            border-radius: 5px;
+            transition: background 0.2s;
+        }
+
+        .correct {
+            background-color: #d4edda !important;
+            color: #155724;
+            font-weight: bold;
+            position: relative;
+        }
+
+        .correct::after {
+            content: " ✔ ";
+            font-size: 0.9rem;
+            font-style: italic;
+        }
+
+        .explanation {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 10px;
+            padding-left: 10px;
+            border-left: 2px solid #ddd;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="quiz-container">
+        <h1>Correction du Quiz de Révision</h1>
+
+        <!-- Question 1 -->
+        <div class="question">
+            <span class="question-text">1. Quel sélecteur a la spécificité la plus haute ?</span>
+            <ul class="options">
+                <li>a) .header .nav a</li>
+                <li class="correct">b) #header a</li>
+                <li>c) header nav a</li>
+                <li>d) a.active</li>
+            </ul>
+
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+            <span class="question-text">2. Avec box-sizing: border-box, un élément avec width: 200px et padding: 20px a
+                une largeur totale de :</span>
+            <ul class="options">
+                <li>a) 240px</li>
+                <li class="correct">b) 200px</li>
+                <li>c) 220px</li>
+                <li>d) 160px</li>
+            </ul>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+            <span class="question-text">3. Pour centrer un élément verticalement et horizontalement avec Flexbox
+                :</span>
+            <ul class="options">
+                <li>a) justify-content: center</li>
+                <li>b) align-items: center</li>
+                <li class="correct">c) justify-content: center ET align-items: center</li>
+                <li>d) text-align: center</li>
+            </ul>
+
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+            <span class="question-text">4. La valeur 1fr en CSS Grid signifie :</span>
+            <ul class="options">
+                <li>a) 1 pixel</li>
+                <li class="correct">b) 1 fraction de l'espace disponible</li>
+                <li>c) 1 pourcentage</li>
+                <li>d) 1 rem</li>
+            </ul>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+            <span class="question-text">5. L'approche "Mobile First" utilise :</span>
+            <ul class="options">
+                <li>a) max-width dans les media queries</li>
+                <li class="correct">b) min-width dans les media queries</li>
+                <li>c) device-width</li>
+                <li>d) orientation</li>
+            </ul>
+
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>
